@@ -1,7 +1,7 @@
 # Authentication Alert Investigation
 
 **Classification:** Simulated lab  
-**Organization:** Halisans Technologies 
+**Organization:** Halisans Technologies
 **Date:** [YYYY-MM-DD]  
 **My role:** [Specific contribution]  
 **Status:** [Planned / In progress / Completed]
